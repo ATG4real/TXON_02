@@ -133,7 +133,7 @@ ORDER BY category, price;
 
 **Result:** 6 products fall in this mid-price range, 3 from each category, from the Wireless Mouse (15.99) to the Dumbbell Set (79.00).
 
-![Q5 result](screenshots/q5_electronics_sports_price_range.jpeg)
+![Q5 result](q5_electronics_sports_price_range.jpeg.jpeg)
 
 ---
 
@@ -151,7 +151,7 @@ Revenue is calculated as `quantity × unit_price` for each order line. Cancelled
 
 **Result:** Total revenue is **72,656.95**.
 
-![Q6 result](screenshots/q6_total_revenue.jpeg)
+![Q6 result](q6_total_revenue.jpeg.jpeg)
 
 ---
 
@@ -180,7 +180,7 @@ ORDER BY revenue DESC;
 | Home & Kitchen | 164 | 5,309.12 | 33.06 |
 | Stationery | 66 | 388.10 | 6.12 |
 
-![Q7 result](screenshots/q7_revenue_by_category.jpeg)
+![Q7 result](screenshots/q7_revenue_by_category.jpeg.jpeg)
 
 ---
 
