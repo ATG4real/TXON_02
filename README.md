@@ -116,7 +116,7 @@ LIMIT 5;
 
 **Result:** The Gel Pen Box (4.99) is the cheapest item, followed by the Coffee Mug, Notebook Pack, Smartphone Case and Cotton T-Shirt, all priced at 12.00 or less.
 
-![Q4 result](screenshots/q4_cheapest_products.jpeg.jpeg)
+![Q4 result](Screenshots/q4_cheapest_products.jpeg.jpeg)
 
 ---
 
