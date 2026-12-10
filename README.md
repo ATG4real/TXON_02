@@ -84,7 +84,7 @@ WHERE city = 'Lagos';
 
 **Result:** 12 of the 40 customers (30%) are in Lagos, which makes it the largest single customer city.
 
-![Q2 result](screenshots/q2_lagos_customers.jpeg.jpeg)
+![Q2 result](Screenshots/q2_lagos_customers.jpeg.jpeg)
 
 ---
 
