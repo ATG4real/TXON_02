@@ -100,7 +100,7 @@ ORDER BY price DESC;
 
 **Result:** 8 products are priced above 50. The Laptop 14-inch (649.00) costs about five times as much as the next item, the Smart Watch (129.00).
 
-![Q3 result](screenshots/q3_products_over_50.jpeg.jpeg)
+![Q3 result](Screenshots/q3_products_over_50.jpeg.jpeg)
 
 ---
 
