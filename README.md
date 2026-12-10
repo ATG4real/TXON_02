@@ -69,7 +69,7 @@ LIMIT 10;
 
 Returns the first 10 customers, which is a quick way to check that the data loaded correctly and see the column layout.
 
-![Q1 result](screenshots/q1_customers_preview.jpeg)
+![Q1 result](q1_customers_preview.jpeg.jpeg)
 
 ---
 
@@ -84,7 +84,7 @@ WHERE city = 'Lagos';
 
 **Result:** 12 of the 40 customers (30%) are in Lagos, which makes it the largest single customer city.
 
-![Q2 result](screenshots/q2_lagos_customers.jpeg)
+![Q2 result](q2_lagos_customers.jpeg.jpeg)
 
 ---
 
@@ -100,7 +100,7 @@ ORDER BY price DESC;
 
 **Result:** 8 products are priced above 50. The Laptop 14-inch (649.00) costs about five times as much as the next item, the Smart Watch (129.00).
 
-![Q3 result](screenshots/q3_products_over_50.jpeg)
+![Q3 result](q3_products_over_50.jpeg.jpeg)
 
 ---
 
@@ -116,7 +116,7 @@ LIMIT 5;
 
 **Result:** The Gel Pen Box (4.99) is the cheapest item, followed by the Coffee Mug, Notebook Pack, Smartphone Case and Cotton T-Shirt, all priced at 12.00 or less.
 
-![Q4 result](screenshots/q4_cheapest_products.jpeg)
+![Q4 result](q4_cheapest_products.jpeg.jpeg)
 
 ---
 
