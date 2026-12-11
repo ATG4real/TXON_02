@@ -151,7 +151,7 @@ Revenue is calculated as `quantity × unit_price` for each order line. Cancelled
 
 **Result:** Total revenue is **72,656.95**.
 
-![Q6 result](screenshots/q6_total_revenue.jpeg.jpeg)
+![Q6 result](Screenshots/q6_total_revenue.jpeg.jpeg)
 
 ---
 
