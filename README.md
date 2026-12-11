@@ -133,7 +133,7 @@ ORDER BY category, price;
 
 **Result:** 6 products fall in this mid-price range, 3 from each category, from the Wireless Mouse (15.99) to the Dumbbell Set (79.00).
 
-![Q5 result](screenshots/q5_electronics_sports_price_range.jpeg.jpeg)
+![Q5 result](Screenshots/q5_electronics_sports_price_range.jpeg.jpeg)
 
 ---
 
