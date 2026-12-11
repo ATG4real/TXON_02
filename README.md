@@ -180,7 +180,7 @@ ORDER BY revenue DESC;
 | Home & Kitchen | 164 | 5,309.12 | 33.06 |
 | Stationery | 66 | 388.10 | 6.12 |
 
-![Q7 result](screenshots/q7_revenue_by_category.jpeg.jpeg)
+![Q7 result](Screenshots/q7_revenue_by_category.jpeg.jpeg)
 
 ---
 
