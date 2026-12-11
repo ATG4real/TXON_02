@@ -198,4 +198,4 @@ ORDER BY revenue DESC;
 
 **Ayotomide Gbadamosi**
 TXON Data Analyst Intern
-[LinkedIn walkthrough video link]
+Linkedin walk through video:https://lnkd.in/p/e5kK6E4N
